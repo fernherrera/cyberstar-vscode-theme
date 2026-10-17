@@ -253,8 +253,8 @@
 		"editorGroup.emptyBackground": "#021016",
 		"editorGroup.focusedEmptyBorder": "#021016",
 		"editorGroupHeader.border": "#20655c",
-		"editorGroupHeader.noTabsBackground": "#021016",
-		"editorGroupHeader.tabsBackground": "#021016",
+		"editorGroupHeader.noTabsBackground": "#052335",
+		"editorGroupHeader.tabsBackground": "#052335",
 		"editorGroupHeader.tabsBorder": "#20655c00",
 		"editorGutter.addedBackground": "#487e02",
 		"editorGutter.addedSecondaryBackground": "#243f01",
@@ -361,7 +361,7 @@
 		"editorWarning.background": "#00000000",
 		"editorWarning.border": "#00000000",
 		"editorWarning.foreground": "#cca700",
-		"editorWatermark.foreground": "#d4d4d499",
+		// "editorWatermark.foreground": "#d4d4d499",
 		"editorWhitespace.foreground": "#e3e4e229",
 		"editorWidget.background": "#052335",
 		"editorWidget.border": "#20655c",
@@ -396,18 +396,17 @@
 		// "gauge.warningBackground": "#b895004d",
 		// "gauge.warningForeground": "#b89500",
 
-		"git.blame.editorDecorationForeground": "#969696",
-
-		"gitDecoration.addedResourceForeground": "#81b88b",
-		"gitDecoration.conflictingResourceForeground": "#e4676b",
-		"gitDecoration.deletedResourceForeground": "#c74e39",
-		"gitDecoration.ignoredResourceForeground": "#8c8c8c",
-		"gitDecoration.modifiedResourceForeground": "#e2c08d",
-		"gitDecoration.renamedResourceForeground": "#73c991",
-		"gitDecoration.stageDeletedResourceForeground": "#c74e39",
-		"gitDecoration.stageModifiedResourceForeground": "#e2c08d",
-		"gitDecoration.submoduleResourceForeground": "#8db9e2",
-		"gitDecoration.untrackedResourceForeground": "#73c991",
+		// "git.blame.editorDecorationForeground": "#969696",
+		// "gitDecoration.addedResourceForeground": "#81b88b",
+		// "gitDecoration.conflictingResourceForeground": "#e4676b",
+		// "gitDecoration.deletedResourceForeground": "#c74e39",
+		// "gitDecoration.ignoredResourceForeground": "#8c8c8c",
+		// "gitDecoration.modifiedResourceForeground": "#e2c08d",
+		// "gitDecoration.renamedResourceForeground": "#73c991",
+		// "gitDecoration.stageDeletedResourceForeground": "#c74e39",
+		// "gitDecoration.stageModifiedResourceForeground": "#e2c08d",
+		// "gitDecoration.submoduleResourceForeground": "#8db9e2",
+		// "gitDecoration.untrackedResourceForeground": "#73c991",
 
 		"icon.foreground": "#999999",
 
@@ -486,7 +485,7 @@
 		"list.focusHighlightForeground": "#2aaaff",
 		"list.focusOutline": "#007fd4",
 		"list.highlightForeground": "#0097fb",
-		"list.hoverBackground": "#00427d2c",
+		"list.hoverBackground": "#00437d66",
 		"list.hoverForeground": "#cccccc",
 		"list.inactiveFocusBackground": "#000000",
 		"list.inactiveFocusOutline": "#00000000",
@@ -500,10 +499,10 @@
 		"listFilterWidget.outline": "#0090c972",
 		"listFilterWidget.shadow": "#0000005c",
 
-		"markdown.extension.editor.codeSpan.background": "#000000",
-		"markdown.extension.editor.codeSpan.border": "#20655c",
-		"markdown.extension.editor.formattingMark.foreground": "#e3e4e229",
-		"markdown.extension.editor.trailingSpace.background": "#cccccc33",
+		// "markdown.extension.editor.codeSpan.background": "#000000",
+		// "markdown.extension.editor.codeSpan.border": "#20655c",
+		// "markdown.extension.editor.formattingMark.foreground": "#e3e4e229",
+		// "markdown.extension.editor.trailingSpace.background": "#cccccc33",
 
 		"mcpIcon.starForeground": "#ff8e00",
 
@@ -815,15 +814,15 @@
 		"tab.activeModifiedBorder": "#3399cc",
 		"tab.border": "#20655c00",
 		"tab.dragAndDropBorder": "#ffffff",
-		"tab.hoverBackground": "#20655c",
+		"tab.hoverBackground": "#20655c80",
 		"tab.hoverBorder": "#20655c00",
 		"tab.hoverForeground": "#c3fded",
-		"tab.inactiveBackground": "#021016",
+		"tab.inactiveBackground": "#052335",
 		"tab.inactiveForeground": "#b8cfc6cf",
 		"tab.inactiveModifiedBorder": "#3399cc80",
 		"tab.lastPinnedBorder": "#cccccc33",
-		"tab.selectedBackground": "#222222",
-		"tab.selectedBorderTop": "#000000",
+		"tab.selectedBackground": "#20655c80",
+		"tab.selectedBorderTop": "#00000000",
 		"tab.selectedForeground": "#ffffffa0",
 		"tab.unfocusedActiveBackground": "#05233580",
 		"tab.unfocusedActiveBorder": "#05233580",
@@ -969,7 +968,50 @@
 		"widget.shadow": "#000000",
 
 		"window.activeBorder": "#20655c80",
-		"window.inactiveBorder": "#00000000"
+		"window.inactiveBorder": "#00000000",
+
+		// Modern UI
+		"modernUI.shellBackground": "#052335",
+		"modernUI.inactiveShellBackground": "#0c2927",
+		
+		"surface.background": "#052335",
+		"surface.foreground": "#cccccc",
+		"surface.border": "#20655c",
+
+		"editor.border": "#00b7b266",
+
+		"modernPanel.border": "#20655c",
+
+		"modernSash.gripForeground": "#55ffb7",
+
+		"modernTab.activeBackground": "#009283",
+		"modernTab.activeForeground": "#f0f0f0",
+		"modernTab.hoverBackground": "#20655c",
+		"modernTab.hoverForeground": "#f0f0f0",
+
+		"modernEditorTab.activeBackground": "#00c7ad",
+		"modernEditorTab.activeActionBackground": "#009283",
+		"modernEditorTab.activeForeground": "#ffffff",
+		"modernEditorTab.activeHoverBackground": "#55ffb7",
+		"modernEditorTab.activeHoverActionBackground": "#009283",
+
+		"modernEditorTab.inactiveBackground": "#0a7aa9",
+		
+		"modernEditorTab.hoverBackground": "#20655c",
+		"modernEditorTab.hoverActionBackground": "#20655c",
+		"modernEditorTab.hoverForeground": "#ffffff",
+
+		"modernEditorTab.selectedActionBackground": "#0c292733",
+
+		"modernActivityBar.background": "#052335",
+		"modernActivityBar.inactiveBackground": "#021016",
+		"modernActivityBar.border": "#00b7b266",
+		"modernActivityBarItem.activeBackground": "#009283",
+		"modernActivityBarItem.activeForeground": "#ffffff",
+		"modernActivityBarItem.hoverBackground": "#009283",
+		"modernActivityBarItem.hoverForeground": "#f0f0f0",
+
+		"statusBar.inactiveBackground": "#052335"
 	},
 	"tokenColors": [
         {
