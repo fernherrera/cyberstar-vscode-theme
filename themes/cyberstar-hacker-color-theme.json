@@ -36,7 +36,7 @@
 		"banner.iconForeground": "#3794ff",
 		
 		"breadcrumb.activeSelectionForeground": "#e0e0e0",
-		"breadcrumb.background": "#052335",
+		"breadcrumb.background": "#021016",
 		"breadcrumb.focusForeground": "#ffffff",
 		"breadcrumb.foreground": "#cccccccc",
 		"breadcrumbPicker.background": "#252526",
@@ -984,12 +984,12 @@
 
 		"modernSash.gripForeground": "#55ffb7",
 
-		"modernTab.activeBackground": "#009283",
+		"modernTab.activeBackground": "#021016",
 		"modernTab.activeForeground": "#f0f0f0",
 		"modernTab.hoverBackground": "#20655c",
 		"modernTab.hoverForeground": "#f0f0f0",
 
-		"modernEditorTab.activeBackground": "#00c7ad",
+		"modernEditorTab.activeBackground": "#021016",
 		"modernEditorTab.activeActionBackground": "#009283",
 		"modernEditorTab.activeForeground": "#ffffff",
 		"modernEditorTab.activeHoverBackground": "#55ffb7",
