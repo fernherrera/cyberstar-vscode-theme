@@ -30,7 +30,7 @@
         "banner.iconForeground": "#FFFFFF",
 
         "breadcrumb.activeSelectionForeground": "#FFFFFF",
-        "breadcrumb.background": "#263525",
+        "breadcrumb.background": "#171717",
         "breadcrumb.focusForeground": "#FFFFFF",
         "breadcrumb.foreground": "#FFFFFF66",
         "breadcrumbPicker.background": "#171717",
@@ -247,7 +247,7 @@
         // "editorGroup.focusedEmptyBorder": null,
         "editorGroupHeader.border": "#000000",
         // "editorGroupHeader.noTabsBackground": "#e4e4e4",
-        "editorGroupHeader.tabsBackground": "#171717",
+        "editorGroupHeader.tabsBackground": "#26352599",
         // "editorGroupHeader.tabsBorder": null,
         // "editorGutter.addedBackground": "#587c0c",
         // "editorGutter.addedSecondaryBackground": "#a7d5b3",
@@ -336,7 +336,7 @@
         "editorStickyScroll.border": "#000000",
         "editorStickyScroll.shadow": "#00000066",
         "editorStickyScrollGutter.background": "#171717",
-        "editorStickyScrollHover.background": "#cbcbcb66",
+        "editorStickyScrollHover.background": "#cbcbcb17",
         "editorSuggestWidget.background": "#263525",
         "editorSuggestWidget.border": "#222720",
         "editorSuggestWidget.focusHighlightForeground": "#fcfcfc",
@@ -590,7 +590,7 @@
         // "outputView.background": null,
         // "outputViewStickyScroll.background": null,
 
-        "panel.background": "#263525",
+        "panel.background": "#171717",
         "panel.border": "#222720",
 		"panel.dropBorder": "#5c5c5c",
         "panelInput.border": "#000000",
@@ -799,7 +799,7 @@
         // "symbolIcon.unitForeground": "#616161",
         // "symbolIcon.variableForeground": "#007acc",
 
-        "tab.activeBackground": "#263525",
+        "tab.activeBackground": "#171717",
         "tab.activeBorder": "#00000000",
         "tab.activeBorderTop": "#AA5800",
         "tab.activeForeground": "#FFFFFF",
@@ -807,7 +807,7 @@
         "tab.border": "#222222",
         "tab.dragAndDropBorder": "#7d4200",
         "tab.hoverBackground": "#26352566",
-        "tab.hoverBorder": "#263525",
+        "tab.hoverBorder": "#171717",
         "tab.hoverForeground": "#FFFFFF",
         "tab.inactiveBackground": "#171717",
         "tab.inactiveForeground": "#FFFFFF66",
@@ -959,7 +959,50 @@
         "widget.shadow": "#00000099",
 
         "window.activeBorder": "#263525",
-        "window.inactiveBorder": "#000000"
+        "window.inactiveBorder": "#000000",
+
+		// Modern UI
+		// "modernUI.shellBackground": "#26352599",
+		// "modernUI.inactiveShellBackground": "#0c2927",
+		
+		// "surface.background": "#052335",
+		// "surface.foreground": "#cccccc",
+		// "surface.border": "#20655c",
+
+		// "editor.border": "#00b7b266",
+
+		// "modernPanel.border": "#20655c",
+
+		// "modernSash.gripForeground": "#55ffb7",
+
+		"modernTab.activeBackground": "#171717",
+		// "modernTab.activeForeground": "#f0f0f0",
+		// "modernTab.hoverBackground": "#20655c",
+		// "modernTab.hoverForeground": "#f0f0f0",
+
+		"modernEditorTab.activeBackground": "#171717",
+		// "modernEditorTab.activeActionBackground": "#009283",
+		// "modernEditorTab.activeForeground": "#ffffff",
+		"modernEditorTab.activeHoverBackground": "#171717",
+		// "modernEditorTab.activeHoverActionBackground": "#009283",
+
+		// "modernEditorTab.inactiveBackground": "#0a7aa9",
+		
+		// "modernEditorTab.hoverBackground": "#20655c",
+		// "modernEditorTab.hoverActionBackground": "#20655c",
+		// "modernEditorTab.hoverForeground": "#ffffff",
+
+		// "modernEditorTab.selectedActionBackground": "#0c292733",
+
+		// "modernActivityBar.background": "#052335",
+		// "modernActivityBar.inactiveBackground": "#021016",
+		// "modernActivityBar.border": "#00b7b266",
+		// "modernActivityBarItem.activeBackground": "#009283",
+		// "modernActivityBarItem.activeForeground": "#ffffff",
+		// "modernActivityBarItem.hoverBackground": "#009283",
+		// "modernActivityBarItem.hoverForeground": "#f0f0f0",
+
+		// "statusBar.inactiveBackground": "#052335"
     },
     "tokenColors": [
         {

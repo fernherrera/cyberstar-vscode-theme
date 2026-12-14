@@ -738,7 +738,7 @@
 		"simpleFindWidget.sashBorder": "#454545",
 
 		"statusBar.background": "#021016",
-		"statusBar.border": "#000000",
+		"statusBar.border": "#20655c",
 		"statusBar.debuggingBackground": "#cc6633",
 		"statusBar.debuggingBorder": "#cc6633",
 		"statusBar.debuggingForeground": "#ffffff",
@@ -807,8 +807,8 @@
 		// "symbolIcon.unitForeground": "#cccccc",
 		// "symbolIcon.variableForeground": "#75beff",
 
-		"tab.activeBackground": "#052335",
-		"tab.activeBorder": "#052335",
+		"tab.activeBackground": "#021016",
+		"tab.activeBorder": "#05233500",
 		"tab.activeBorderTop": "#55ffb7",
 		"tab.activeForeground": "#b0b4b2",
 		"tab.activeModifiedBorder": "#3399cc",
@@ -817,14 +817,14 @@
 		"tab.hoverBackground": "#20655c80",
 		"tab.hoverBorder": "#20655c00",
 		"tab.hoverForeground": "#c3fded",
-		"tab.inactiveBackground": "#052335",
+		"tab.inactiveBackground": "#05233500",
 		"tab.inactiveForeground": "#b8cfc6cf",
-		"tab.inactiveModifiedBorder": "#3399cc80",
+		"tab.inactiveModifiedBorder": "#3399cc00",
 		"tab.lastPinnedBorder": "#cccccc33",
 		"tab.selectedBackground": "#20655c80",
 		"tab.selectedBorderTop": "#00000000",
 		"tab.selectedForeground": "#ffffffa0",
-		"tab.unfocusedActiveBackground": "#05233580",
+		"tab.unfocusedActiveBackground": "#05233500",
 		"tab.unfocusedActiveBorder": "#05233580",
 		"tab.unfocusedActiveBorderTop": "#55ffb780",
 		"tab.unfocusedActiveForeground": "#c3fded80",
@@ -971,7 +971,7 @@
 		"window.inactiveBorder": "#00000000",
 
 		// Modern UI
-		"modernUI.shellBackground": "#052335",
+		"modernUI.shellBackground": "#021016",
 		"modernUI.inactiveShellBackground": "#0c2927",
 		
 		"surface.background": "#052335",
